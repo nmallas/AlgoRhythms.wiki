@@ -1,1 +1,1 @@
-In porgress
+{ authentication: { id: 1, email: demo@user.io}}
