@@ -11,6 +11,8 @@
 | Get            | /visualizations          |  View Algo Visualizations |
 
 # Backend Routes:
+| Method         | Path                     | Purpose              |
+|---             |---                       |---                   |
 | Post           | /api/users                   |  Create User Account |
 | Post           | /api/users/login             |  Authenticate User   |
 | Post           | /api/quizzes                 |  Create New Quiz |
