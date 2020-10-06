@@ -9,4 +9,4 @@ This project is currently hosted on Heroku!
 * [Feature List](https://github.com/nmallas/AlgoRhythms/wiki/Feature-List)
 * [Database Schema](https://github.com/nmallas/AlgoRhythms/wiki/Database-Schema)
 * [Redux Sample State](https://github.com/nmallas/AlgoRhythms/wiki/Redux-Sample-State)
-* [Back-End Routes](https://github.com/nmallas/AlgoRhythms/wiki/Back-End-Routes)
+* [RESTful Routes](https://github.com/nmallas/AlgoRhythms/wiki/Restful-Routes)
