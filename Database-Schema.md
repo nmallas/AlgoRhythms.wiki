@@ -1,1 +1,1 @@
-https://drawsql.app/app-academy-6/diagrams/algorythms#
+![](https://github.com/nmallas/AlgoRhythms/blob/master/client/src/images/DB_Schema.png)
