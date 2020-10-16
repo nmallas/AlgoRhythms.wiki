@@ -2,7 +2,7 @@ Welcome to the AlgoRhythms wiki!
 
 This is a full-stack web application built using React + Redux (front-end) & SQLAlchemy + Flask + PostgreSQL (back-end) 
 
-This project is currently hosted on Heroku!
+This project is [currently hosted on Heroku](https://algorhythms-app.herokuapp.com/)!
 
 # AlgoRhythms Wiki
 
